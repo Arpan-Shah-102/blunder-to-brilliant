@@ -1,16 +1,26 @@
-# React + Vite
+# Blunder to Brilliant
+Blunder to Brilliant is a website made to showcase some of my chess games and why I like chess. It will include some of my games that you can review and interactive puzzles.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Technologies Used
+1. React.js
+2. react-chessboard
+3. chess.js
 
-Currently, two official plugins are available:
+### Setup
+#### Online
+1. Visit [https://blunder-to-brilliant.vercel.app](https://blunder-to-brilliant.vercel.app) in your browser
+#### Localy
+1. Download the project code and unzip it
+2. Open the project code in the terminal
+3. Run `npm install` to install proper modules
+4. Run `npm run dev` to start the code
+5. Visit [http://localhost:5173/](http://localhost:5173/) in your browser
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Update Log
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#### Basic Update V0.5 - 12/28/2026
+This update creates the basic styling and framework
+1. Added Error page handling
+2. Created Logo and Icons
+3. Created navbar, header, and footer
+4. Added game PGNs to gameData.js
